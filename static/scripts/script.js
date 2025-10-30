@@ -44,10 +44,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function formatOffset(offsetMs) {
         const abs = Math.abs(Math.round(offsetMs));
-        if (abs < 100) return "Your time is exact";
+        if (abs < 100) return "your time is exact";
         return offsetMs > 0
-            ? `Your clock is ${abs} ms behind`
-            : `Your clock is ${abs} ms ahead`;
+            ? `your clock is ${abs} ms behind`
+            : `your clock is ${abs} ms ahead`;
     }
 
     function displayTime() {
