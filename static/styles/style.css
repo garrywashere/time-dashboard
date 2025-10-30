@@ -1,0 +1,84 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body {
+    font-family: "Fira Code", monospace;
+    background: #000;
+    color: #4eee85;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    font-size: 8em;
+    margin: 0.1em;
+}
+
+small {
+    color: #aaa;
+}
+
+#date {
+    white-space: pre-line;
+    text-align: center;
+    color: #aaa;
+    font-size: 1em;
+    margin-top: 0.2em;
+}
+
+#diff {
+    font-size: 1.25em;
+    margin-top: 0.5em;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.5em 1em;
+    box-sizing: border-box;
+}
+
+.brand-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.brand-title {
+    font-size: 1.25em;
+    color: #4eee85;
+    margin: 0;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 0.5em 1em;
+    text-align: center;
+    color: #777;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
